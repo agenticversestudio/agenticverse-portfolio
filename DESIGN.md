@@ -1,5 +1,10 @@
 # Agentic Verse — Design System
 
+> ⚠️ **SUPERSEDED (2026-06-14).** This is the OLD v1 Stitch extraction (indigo/cyan, `#0A0A0F`).
+> The live design system is **`DESIGN_SYSTEM.md` (v2 — Premium Dark Editorial)**: warm black
+> `#161316`, single orange accent `#FF6D29`, bone `#ECE6DC`. Use DESIGN_SYSTEM.md for all code.
+> This file is kept only as a historical record of the original Stitch export.
+
 > Extracted from Stitch project `9001555323055148015` — "Agentic Verse - Homepage (Desktop)"  
 > Source file: `stitch-exports/homepage-desktop.html`  
 > Date: June 2026
@@ -14,22 +19,29 @@
 
 ## Color Tokens (Stitch Material You System)
 
-### Core Brand (use these in code)
+### Core Brand — ❌ OLD v1 (do NOT use in code — see `DESIGN_SYSTEM.md` v2)
+
+> These v1 indigo/cyan tokens are retired. The current mapping is below; full spec in DESIGN_SYSTEM.md.
+
+| v2 Token | Value | Role |
+|----------|-------|------|
+| Warm Black | `#161316` | Page background |
+| Raised | `#1F1B1F` | Card surface |
+| Surface Deep | `#121012` | Darkest surface |
+| Signal Orange | `#FF6D29` | THE accent (headline word + CTAs + link hover only) |
+| Bone | `#ECE6DC` | Primary text / headings |
+| Ash | `#A39D94` | Secondary / muted text |
+| Hairline | `#3A343A` | Borders, dividers |
+
+<details><summary>Retired v1 tokens (historical)</summary>
+
 | Token | Value | Usage |
 |-------|-------|-------|
 | `background` | `#0A0A0F` | Page background |
-| `surface` | `#12121A` | Card surface |
-| `surface-dim` | `#101415` | Darkest surface |
 | `primary` | `#c0c1ff` | Primary brand (light indigo) |
-| `primary-container` | `#8083ff` | Primary container/button |
-| `on-primary` | `#1000a9` | Text on primary |
 | `secondary` | `#5de6ff` | Secondary brand (cyan) |
-| `secondary-container` | `#00cbe6` | Secondary container |
-| `on-background` | `#e0e3e5` | Body text |
-| `on-surface` | `#e0e3e5` | Surface text |
-| `on-surface-variant` | `#c7c4d7` | Secondary text |
-| `outline` | `#908fa0` | Borders |
-| `outline-variant` | `#464554` | Subtle borders |
+
+</details>
 
 ### Surface Containers (dark to light)
 | Token | Value |
