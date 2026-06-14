@@ -2,6 +2,7 @@
 
 import { useRef } from 'react';
 import { motion, useInView, useReducedMotion } from 'framer-motion';
+import type { TargetAndTransition } from 'framer-motion';
 import styles from './About.module.css';
 
 const FOUNDERS = [
@@ -47,7 +48,7 @@ export default function About() {
   const inView = useInView(ref, { once: true, margin: '-80px' });
   const reduce = useReducedMotion();
 
-  const show = (anim: object, delay: number) => ({
+  const show = (anim: TargetAndTransition, delay: number) => ({
     initial: reduce ? false : anim,
     animate: inView ? { opacity: 1, x: 0, y: 0 } : reduce ? undefined : anim,
     transition: { duration: 0.55, delay, ease: [0.22, 1, 0.36, 1] as const },
