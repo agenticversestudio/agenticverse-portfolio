@@ -1,7 +1,7 @@
 import Hero from '@/components/sections/Hero';
-import Services from '@/components/sections/Services';
 import Stats from '@/components/sections/Stats';
-import CaseStudies from '@/components/sections/CaseStudies';
+import Services from '@/components/sections/Services';
+import Work from '@/components/sections/Work';
 import About from '@/components/sections/About';
 import CTA from '@/components/sections/CTA';
 
@@ -11,7 +11,7 @@ export default function HomePage() {
       <Hero />
       <Stats />
       <Services />
-      <CaseStudies />
+      <Work />
       <About />
       <CTA />
     </>
