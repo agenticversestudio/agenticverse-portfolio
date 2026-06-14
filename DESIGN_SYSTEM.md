@@ -197,6 +197,29 @@ const inView = useInView(ref, { once: true, margin: '-80px' });
 }
 ```
 
+### Ambient glow (global background layer)
+
+> A single fixed, pointer-events-none layer behind all content (`body::before`). Pure CSS,
+> static (no animation). Ambient depth only — never applied to UI elements or text surfaces.
+> Purple is permitted **here alone**, at near-invisible alpha, for cool/warm balance — it is
+> NOT a UI color and must never appear on components.
+
+| Value | Role |
+|-------|------|
+| `rgba(255, 109, 41, 0.06)` | Warm orange glow — top-left |
+| `rgba(186, 85, 211, 0.05)` | Faint purple glow — bottom-right (ambient only) |
+| layer `opacity` | `0.5` · `z-index: -1` · `position: fixed` |
+
+```css
+body::before {
+  content: ''; position: fixed; inset: 0; z-index: -1;
+  pointer-events: none; opacity: 0.5;
+  background:
+    radial-gradient(55% 45% at 12% 6%, rgba(255, 109, 41, 0.06) 0%, transparent 60%),
+    radial-gradient(50% 45% at 88% 94%, rgba(186, 85, 211, 0.05) 0%, transparent 62%);
+}
+```
+
 ### Shadows
 
 | Token | Value | Use |
