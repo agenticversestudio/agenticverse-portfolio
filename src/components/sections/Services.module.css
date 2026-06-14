@@ -1,144 +1,107 @@
-/* ─── Services ─── */
 .services {
-  background: var(--color-bg-secondary);
-  border-top: 1px solid rgba(255, 255, 255, 0.05);
-}
-
-.eyebrow {
-  font-family: var(--font-body);
-  font-size: var(--text-sm);
-  font-weight: 500;
-  color: var(--color-brand-secondary);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  margin-bottom: var(--space-4);
+  background: var(--c-bg);
+  border-top: 1px solid var(--c-border-subtle);
 }
 
 .heading {
-  font-family: var(--font-heading);
-  font-size: clamp(2rem, 4.5vw, 3.5rem);
-  font-weight: 900;
-  letter-spacing: -0.025em;
-  line-height: 1.1;
-  color: var(--color-text-primary);
-  margin-bottom: var(--space-10);
+  font-size: var(--text-h2);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  margin: var(--space-3) 0 var(--space-16);
+  max-width: 18ch;
 }
 
-/* Wing tabs */
-.tabs {
+.wing {
+  margin-top: var(--space-16);
+}
+.wing:first-of-type {
+  margin-top: 0;
+}
+
+.wingHead {
   display: flex;
-  gap: 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
-  margin-bottom: var(--space-6);
+  align-items: baseline;
+  gap: var(--space-4);
+  flex-wrap: wrap;
 }
 
-.tab {
-  position: relative;
-  padding: var(--space-4) var(--space-8);
-  cursor: pointer;
-  background: none;
-  border: none;
-  color: var(--color-text-secondary);
-  font-family: var(--font-heading);
-  font-size: var(--text-sm);
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  transition: color var(--transition-fast);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+.wingLabel {
+  font-family: var(--font-display);
+  font-size: var(--text-h3);
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  color: var(--c-bone);
 }
 
-.tab:hover {
-  color: var(--color-text-primary);
+.wingKind {
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--c-ash);
 }
 
-.tabLabel {
-  display: block;
+.wingTagline {
+  font-size: var(--text-body);
+  color: var(--c-bone-dim);
+  margin: var(--space-3) 0 var(--space-8);
 }
 
-.tabActive {
-  color: var(--color-text-primary);
-}
-
-/* Framer Motion shared underline — layoutId="tab-underline" */
-.tabUnderline {
-  position: absolute;
-  bottom: -1px;
-  left: 0;
-  right: 0;
-  height: 2px;
-  background: var(--gradient-primary);
-  border-radius: 2px 2px 0 0;
-  display: block;
-}
-
-.tagline {
-  font-size: var(--text-base);
-  color: var(--color-text-secondary);
-  margin-bottom: var(--space-8);
-  line-height: 1.6;
-}
-
-/* 2×2 card grid */
 .grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: 1fr;
   gap: var(--space-6);
 }
 
-/* Service card — glassmorphism */
 .card {
-  background: rgba(255, 255, 255, 0.025);
-  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: var(--c-raised);
+  border: 1px solid var(--c-border);
   border-radius: var(--radius-lg);
   padding: var(--space-8);
   display: flex;
   flex-direction: column;
   gap: var(--space-4);
-  transition: border-color var(--transition-base), background var(--transition-base);
-  cursor: default;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
 }
 
 .card:hover {
-  border-color: rgba(99, 102, 241, 0.35);
-  background: rgba(99, 102, 241, 0.04);
+  transform: translateY(-2px) scale(1.02);
+  border-color: var(--c-orange-border);
+  background: var(--c-surface-high);
 }
 
-.icon {
-  color: var(--color-brand-primary);
-  flex-shrink: 0;
+.iconWrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  background: var(--c-orange-soft);
+  color: var(--c-orange);
 }
 
 .cardTitle {
-  font-family: var(--font-heading);
-  font-size: var(--text-xl);
+  font-family: var(--font-display);
+  font-size: var(--text-h4);
   font-weight: 700;
-  color: var(--color-text-primary);
   letter-spacing: -0.01em;
-  line-height: 1.2;
+  line-height: 1.25;
+  color: var(--c-bone);
 }
 
 .cardDesc {
-  font-size: var(--text-sm);
-  color: var(--color-text-secondary);
-  line-height: 1.7;
+  font-size: var(--text-body-sm);
+  color: var(--c-bone-dim);
+  line-height: 1.6;
 }
 
-/* ─── Responsive ─── */
-@media (max-width: 640px) {
-  .grid {
-    grid-template-columns: 1fr;
-  }
-
-  .tab {
-    padding: var(--space-4) var(--space-5);
-  }
+@media (min-width: 768px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
 }
 
-@media (max-width: 375px) {
-  .tab {
-    padding: var(--space-3) var(--space-4);
-    font-size: var(--text-xs);
-  }
+@media (min-width: 1024px) {
+  .grid { grid-template-columns: repeat(4, 1fr); }
 }

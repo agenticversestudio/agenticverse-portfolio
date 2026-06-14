@@ -1,159 +1,150 @@
-/* Google Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800;900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+/* ===== FONTS ===== */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
 
-/* ─── Brand Design System ─── */
+/* ===== AgenticVerse Design System v2 — Premium Dark Editorial =====
+   Single source of truth: DESIGN_SYSTEM.md §6. Do not hardcode values in components. */
+
 :root {
-  /* Colors */
-  --color-bg-primary: #0A0A0F;
-  --color-bg-secondary: #111118;
-  --color-bg-card: rgba(255, 255, 255, 0.05);
-  --color-brand-primary: #6366F1;
-  --color-brand-secondary: #22D3EE;
-  --color-brand-purple: #8B5CF6;
-  --color-text-primary: #F8FAFC;
-  --color-text-secondary: #94A3B8;
-  --color-border: rgba(255, 255, 255, 0.1);
+  /* ===== COLOR — CORE ===== */
+  --c-bg: #161316;            /* Warm Black — page bg */
+  --c-raised: #1F1B1F;        /* card surface */
+  --c-surface-deep: #121012;  /* darkest surface */
+  --c-surface-high: #272229;  /* card hover */
+  --c-orange: #FF6D29;        /* THE accent */
+  --c-orange-hover: #E85D1C;  /* CTA hover */
+  --c-bone: #ECE6DC;          /* primary text */
+  --c-ash: #A39D94;           /* secondary text */
+  --c-hairline: #3A343A;      /* dividers */
 
-  /* Gradients */
-  --gradient-primary: linear-gradient(135deg, #6366F1, #22D3EE);
-  --gradient-secondary: linear-gradient(135deg, #8B5CF6, #6366F1);
-  --gradient-text: linear-gradient(135deg, #6366F1, #22D3EE);
+  /* ===== COLOR — DERIVED ===== */
+  --c-orange-soft: rgba(255, 109, 41, 0.12);
+  --c-orange-border: rgba(255, 109, 41, 0.32);
+  --c-bone-dim: rgba(236, 230, 220, 0.7);
+  --c-border-subtle: rgba(236, 230, 220, 0.08);
+  --c-border: rgba(236, 230, 220, 0.12);
 
-  /* Typography */
-  --font-heading: 'Outfit', sans-serif;
+  /* ===== TYPOGRAPHY ===== */
+  --font-display: 'Outfit', sans-serif;
   --font-body: 'Inter', sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
 
-  /* Font sizes — mobile-first fluid scale */
-  --text-xs: clamp(0.75rem, 1.5vw, 0.875rem);
-  --text-sm: clamp(0.875rem, 2vw, 1rem);
-  --text-base: clamp(1rem, 2.5vw, 1.125rem);
-  --text-lg: clamp(1.125rem, 3vw, 1.25rem);
-  --text-xl: clamp(1.25rem, 3.5vw, 1.5rem);
-  --text-2xl: clamp(1.5rem, 4vw, 2rem);
-  --text-3xl: clamp(2rem, 5vw, 3rem);
-  --text-4xl: clamp(2.5rem, 6vw, 4rem);
-  --text-hero: clamp(2.75rem, 8vw, 5.5rem);
+  --text-display: clamp(2.75rem, 8vw, 5.5rem);
+  --text-h1: clamp(2.25rem, 6vw, 4rem);
+  --text-h2: clamp(1.875rem, 4.5vw, 3rem);
+  --text-h3: clamp(1.375rem, 3vw, 1.75rem);
+  --text-h4: clamp(1.125rem, 2.5vw, 1.375rem);
+  --text-body-lg: clamp(1.125rem, 2.5vw, 1.25rem);
+  --text-body: clamp(1rem, 2vw, 1.0625rem);
+  --text-body-sm: 0.9375rem;
+  --text-eyebrow: 0.8125rem;
+  --text-label: 0.75rem;
+  --text-data: clamp(2rem, 5vw, 3.25rem);
 
-  /* Spacing */
-  --space-1: 4px;
-  --space-2: 8px;
-  --space-3: 12px;
-  --space-4: 16px;
-  --space-5: 20px;
-  --space-6: 24px;
-  --space-8: 32px;
-  --space-10: 40px;
-  --space-12: 48px;
-  --space-16: 64px;
-  --space-20: 80px;
-  --space-24: 96px;
+  /* ===== SPACING ===== */
+  --space-1: 4px;   --space-2: 8px;   --space-3: 12px;
+  --space-4: 16px;  --space-5: 20px;  --space-6: 24px;
+  --space-8: 32px;  --space-10: 40px; --space-12: 48px;
+  --space-16: 64px; --space-20: 80px; --space-24: 96px;
   --space-32: 128px;
 
-  /* Border radius */
+  /* ===== RADIUS ===== */
   --radius-sm: 8px;
   --radius-md: 12px;
   --radius-lg: 16px;
   --radius-xl: 24px;
-  --radius-full: 9999px;
+  --radius-pill: 9999px;
 
-  /* Shadows */
-  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.3);
-  --shadow-glow: 0 0 40px rgba(99, 102, 241, 0.15);
-  --shadow-glow-cyan: 0 0 40px rgba(34, 211, 238, 0.12);
-  --shadow-card-hover: 0 8px 40px rgba(0, 0, 0, 0.4);
+  /* ===== SHADOWS ===== */
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.35);
+  --shadow-card-hover: 0 12px 48px rgba(0, 0, 0, 0.45);
+  --shadow-orange: 0 8px 32px rgba(255, 109, 41, 0.22);
 
-  /* Transitions */
+  /* ===== MOTION ===== */
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
   --transition-fast: 150ms ease;
   --transition-base: 250ms ease;
-  --transition-slow: 400ms ease;
 
-  /* Layout */
+  /* ===== LAYOUT ===== */
   --container-max: 1200px;
   --container-padding: clamp(1rem, 5vw, 2.5rem);
 }
 
-/* ─── Reset & Base ─── */
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+/* ===== BASE ===== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-html {
-  height: 100%;
-  color-scheme: dark;
-  scroll-behavior: smooth;
-}
+html { color-scheme: dark; scroll-behavior: smooth; }
 
 body {
-  min-height: 100%;
-  background-color: var(--color-bg-primary);
-  color: var(--color-text-primary);
+  background: var(--c-bg);
+  color: var(--c-bone);
   font-family: var(--font-body);
-  font-size: var(--text-base);
-  line-height: 1.6;
+  font-size: var(--text-body);
+  line-height: 1.7;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
 }
 
-/* ─── Typography ─── */
-h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-heading);
-  font-weight: 700;
-  line-height: 1.15;
-  color: var(--color-text-primary);
-}
+h1, h2, h3, h4 { font-family: var(--font-display); color: var(--c-bone); }
+p { color: var(--c-bone-dim); }
+a { color: inherit; text-decoration: none; transition: color var(--transition-fast); }
+a:hover { color: var(--c-orange); }
+code, pre { font-family: var(--font-mono); }
+img, video { max-width: 100%; height: auto; display: block; }
 
-p {
-  color: var(--color-text-secondary);
-  line-height: 1.7;
-}
+/* ===== SIGNATURE: orange highlight word ===== */
+.accent { color: var(--c-orange); }
 
-a {
-  color: inherit;
-  text-decoration: none;
-  transition: color var(--transition-fast);
-}
-
-code, pre {
+/* ===== EYEBROW (mono label above headings) ===== */
+.eyebrow {
   font-family: var(--font-mono);
+  font-size: var(--text-eyebrow);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--c-orange);
 }
 
-img, video {
-  max-width: 100%;
-  height: auto;
-  display: block;
+/* ===== PRIMARY CTA ===== */
+.btn-primary {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 15px var(--space-8);
+  background: var(--c-orange);
+  color: #fff;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-body);
+  border-radius: var(--radius-pill);
+  transition: background var(--transition-fast), transform var(--transition-fast);
+  cursor: pointer;
 }
+.btn-primary:hover { background: var(--c-orange-hover); transform: translateY(-1px); color: #fff; }
 
-/* ─── Layout Utilities ─── */
-.container {
-  width: 100%;
-  max-width: var(--container-max);
-  margin: 0 auto;
-  padding: 0 var(--container-padding);
+/* ===== SECONDARY CTA ===== */
+.btn-secondary {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 14px var(--space-8);
+  background: transparent;
+  color: var(--c-bone);
+  font-family: var(--font-display);
+  font-weight: 600;
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-pill);
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+  cursor: pointer;
 }
+.btn-secondary:hover { border-color: var(--c-orange-border); background: var(--c-orange-soft); }
 
-.section {
-  padding: var(--space-24) 0;
-}
+/* ===== LAYOUT UTILITIES ===== */
+.container { width: 100%; max-width: var(--container-max); margin: 0 auto; padding: 0 var(--container-padding); }
+.section { padding: var(--space-32) 0; }
+@media (max-width: 768px) { .section { padding: var(--space-20) 0; } }
 
-/* ─── Gradient Text Utility ─── */
-.gradient-text {
-  background: var(--gradient-text);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
+/* ===== FOCUS ===== */
+:focus-visible { outline: 2px solid var(--c-orange); outline-offset: 2px; }
 
-/* ─── Glass Card Utility ─── */
-.glass-card {
-  background: var(--color-bg-card);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-lg);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+/* ===== REDUCED MOTION ===== */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  html { scroll-behavior: auto; }
 }
