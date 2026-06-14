@@ -1,0 +1,123 @@
+.work {
+  background: var(--c-surface-deep);
+  border-top: 1px solid var(--c-border-subtle);
+}
+
+.heading {
+  font-size: var(--text-h2);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  margin: var(--space-3) 0 var(--space-5);
+  max-width: 16ch;
+}
+
+.intro {
+  font-size: var(--text-body-lg);
+  color: var(--c-bone-dim);
+  line-height: 1.6;
+  max-width: 56ch;
+  margin-bottom: var(--space-16);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+/* Real project card — solid editorial surface */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  background: var(--c-raised);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-12);
+  box-shadow: var(--shadow-card);
+  transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+  color: var(--c-bone);
+}
+.card:hover {
+  transform: translateY(-2px) scale(1.02);
+  border-color: var(--c-orange-border);
+  background: var(--c-surface-high);
+  color: var(--c-bone);
+}
+
+.cardTag {
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--c-ash);
+}
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-h3);
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  color: var(--c-bone);
+}
+
+.cardDesc {
+  font-size: var(--text-body);
+  color: var(--c-bone-dim);
+  line-height: 1.65;
+}
+
+.cardLink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: var(--text-body-sm);
+  color: var(--c-orange);
+}
+.arrow {
+  transition: transform 0.25s ease;
+}
+.card:hover .arrow {
+  transform: translate(2px, -2px);
+}
+
+/* Honest empty state — dashed, recessed */
+.soon {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  justify-content: center;
+  background: transparent;
+  border: 1px dashed var(--c-hairline);
+  border-radius: var(--radius-lg);
+  padding: var(--space-12);
+}
+
+.soonLabel {
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--c-ash);
+}
+
+.soonTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-h3);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--c-ash);
+}
+
+.soonDesc {
+  font-size: var(--text-body);
+  color: var(--c-bone-dim);
+  line-height: 1.65;
+}
+
+@media (min-width: 768px) {
+  .grid { grid-template-columns: 1fr 1fr; }
+}
