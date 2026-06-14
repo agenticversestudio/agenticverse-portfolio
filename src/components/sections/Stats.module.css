@@ -1,82 +1,56 @@
-/* ─── Stats Strip ─── */
 .stats {
-  background: var(--color-bg-secondary);
-  border-top: 1px solid rgba(255, 255, 255, 0.05);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-  padding: 0;
+  background: var(--c-bg);
+  border-top: 1px solid var(--c-border-subtle);
+  border-bottom: 1px solid var(--c-border-subtle);
 }
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: 1fr;
   gap: 0;
 }
 
-/* Left-aligned stat items with border-left separators */
 .item {
   display: flex;
   flex-direction: column;
   gap: var(--space-2);
   padding: var(--space-10) var(--space-8);
-  border-left: 1px solid rgba(255, 255, 255, 0.06);
+  border-top: 1px solid var(--c-border-subtle);
 }
-
 .item:first-child {
-  border-left: none;
+  border-top: none;
 }
 
+/* Data numbers are clean bone — orange is reserved for accents, not stats */
 .value {
-  font-family: var(--font-heading);
-  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-family: var(--font-display);
+  font-size: var(--text-data);
   font-weight: 800;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.02em;
   line-height: 1;
-  display: block;
+  color: var(--c-bone);
 }
 
 .label {
-  font-family: var(--font-heading);
-  font-size: var(--text-base);
-  font-weight: 700;
-  color: var(--color-text-primary);
-  line-height: 1.3;
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--c-bone);
+  margin-top: var(--space-2);
 }
 
 .desc {
-  font-size: var(--text-sm);
-  color: var(--color-text-secondary);
+  font-size: var(--text-body-sm);
+  color: var(--c-ash);
   line-height: 1.5;
 }
 
-/* ─── Responsive ─── */
-@media (max-width: 1024px) {
-  .grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
+@media (min-width: 768px) {
+  .grid { grid-template-columns: repeat(3, 1fr); }
   .item {
-    padding: var(--space-8) var(--space-6);
+    border-top: none;
+    border-left: 1px solid var(--c-border-subtle);
   }
-
-  .item:nth-child(odd) {
-    border-left: none;
-  }
-
-  .item:nth-child(even) {
-    border-left: 1px solid rgba(255, 255, 255, 0.06);
-  }
-
-  .item:nth-child(n + 3) {
-    border-top: 1px solid rgba(255, 255, 255, 0.06);
-  }
-}
-
-@media (max-width: 480px) {
-  .item {
-    padding: var(--space-6) var(--space-5);
-  }
-
-  .value {
-    font-size: clamp(2rem, 10vw, 3rem);
-  }
+  .item:first-child { border-left: none; }
 }
