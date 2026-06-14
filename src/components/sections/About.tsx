@@ -1,91 +1,89 @@
 'use client';
+
 import { useRef } from 'react';
-import { motion, useInView } from 'framer-motion';
-import { MapPin } from 'lucide-react';
+import { motion, useInView, useReducedMotion } from 'framer-motion';
 import styles from './About.module.css';
 
 const FOUNDERS = [
   {
-    name: 'Jagatmohan',
+    name: 'Jagatmohan Padhan',
     role: 'Technical Lead',
     wing: 'AI & Automation',
-    initials: 'JM',
-    avatarClass: styles.avatarIndigo,
-    bio: '10+ years building full-stack applications, AI agents, and automation pipelines. Led Sambalpuriverse AI Agent, HotelOS, and multiple content generation systems from idea to production.',
-    skills: ['AI Agents', 'n8n Automation', 'Next.js', 'Python', 'Full-Stack SaaS'],
+    initials: 'JP',
+    bio: 'Builds the technical core — AI agents, automation pipelines, and full-stack products. 10+ years in software, now focused on shipping autonomous systems for real businesses.',
+    skills: ['AI Agents', 'n8n Automation', 'Next.js', 'Full-Stack SaaS'],
   },
   {
     name: 'Shriyan Shakti',
     role: 'Creative Lead',
     wing: 'Design & Marketing',
     initials: 'SS',
-    avatarClass: styles.avatarCyan,
-    bio: 'Strategist and creative director behind Graficverse. Specializes in brand identity, social media strategy, and AI-powered content pipelines for modern businesses.',
-    skills: ['Brand Identity', 'Social Media AI', 'Content Strategy', 'SEO/GEO', 'Campaign Design'],
+    bio: 'Leads Graficverse — brand identity, content strategy, and social systems. Turns AI-first capability into a voice and look that businesses remember.',
+    skills: ['Brand Identity', 'Social Media AI', 'Content Strategy', 'SEO & GEO'],
   },
 ];
+
+function PinIcon() {
+  return (
+    <svg
+      width="14"
+      height="14"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.6"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M12 21s-6-5.3-6-10a6 6 0 0 1 12 0c0 4.7-6 10-6 10Z" />
+      <circle cx="12" cy="11" r="2" />
+    </svg>
+  );
+}
 
 export default function About() {
   const ref = useRef<HTMLElement>(null);
   const inView = useInView(ref, { once: true, margin: '-80px' });
+  const reduce = useReducedMotion();
+
+  const show = (anim: object, delay: number) => ({
+    initial: reduce ? false : anim,
+    animate: inView ? { opacity: 1, x: 0, y: 0 } : reduce ? undefined : anim,
+    transition: { duration: 0.55, delay, ease: [0.22, 1, 0.36, 1] as const },
+  });
 
   return (
     <section className={`${styles.about} section`} id="about" ref={ref}>
       <div className="container">
         <div className={styles.inner}>
-          {/* Left — sticky intro */}
           <div className={styles.intro}>
-            <motion.p
-              className={styles.eyebrow}
-              initial={{ opacity: 0, y: 12 }}
-              animate={inView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.5 }}
-            >
-              Who We Are
+            <motion.p className="eyebrow" {...show({ opacity: 0, y: 16 }, 0)}>
+              About
             </motion.p>
-            <motion.h2
-              className={styles.heading}
-              initial={{ opacity: 0, y: 16 }}
-              animate={inView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.55, delay: 0.08 }}
-            >
-              Two builders.{' '}
-              <span className="gradient-text">One vision.</span>
+            <motion.h2 className={styles.heading} {...show({ opacity: 0, y: 16 }, 0.08)}>
+              Two builders, one <span className="accent">vision</span>.
             </motion.h2>
-            <motion.p
-              className={styles.sub}
-              initial={{ opacity: 0, y: 12 }}
-              animate={inView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.5, delay: 0.15 }}
-            >
-              Agentic Verse is an AI-first technology studio based in India. We build the systems that make businesses run faster — autonomous agents, smart automation, and software that works without you watching.
+            <motion.p className={styles.sub} {...show({ opacity: 0, y: 16 }, 0.15)}>
+              AgenticVerse is an AI-first studio based in India. We build the systems
+              that make businesses run faster — autonomous agents, smart automation,
+              and software that works without you watching.
             </motion.p>
-
-            <motion.div
-              className={styles.location}
-              initial={{ opacity: 0 }}
-              animate={inView ? { opacity: 1 } : {}}
-              transition={{ duration: 0.5, delay: 0.25 }}
-            >
-              <MapPin size={14} strokeWidth={1.5} aria-hidden="true" />
-              <span>India</span>
-            </motion.div>
+            <motion.p className={styles.location} {...show({ opacity: 0, y: 12 }, 0.25)}>
+              <PinIcon />
+              <span>India · since 2016</span>
+            </motion.p>
           </div>
 
-          {/* Right — founders */}
           <div className={styles.founders}>
             {FOUNDERS.map((f, i) => (
-              <motion.div
+              <motion.article
                 key={f.name}
                 className={styles.card}
-                initial={{ opacity: 0, x: 28 }}
-                animate={inView ? { opacity: 1, x: 0 } : {}}
-                transition={{ duration: 0.55, delay: 0.12 + i * 0.12 }}
+                {...show({ opacity: 0, x: 28 }, 0.12 + i * 0.12)}
               >
                 <div className={styles.cardHead}>
-                  <span className={`${styles.avatar} ${f.avatarClass}`}>
-                    {f.initials}
-                  </span>
+                  <span className={styles.avatar}>{f.initials}</span>
                   <div>
                     <p className={styles.name}>{f.name}</p>
                     <p className={styles.roleLabel}>
@@ -103,7 +101,7 @@ export default function About() {
                     </span>
                   ))}
                 </div>
-              </motion.div>
+              </motion.article>
             ))}
           </div>
         </div>
