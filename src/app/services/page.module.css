@@ -1,0 +1,132 @@
+.hero {
+  padding-top: var(--space-32);
+}
+
+.heading {
+  font-size: var(--text-h1);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.08;
+  margin: var(--space-3) 0 var(--space-6);
+  max-width: 18ch;
+}
+
+.intro {
+  font-size: var(--text-body-lg);
+  color: var(--c-bone-dim);
+  line-height: 1.65;
+  max-width: 58ch;
+}
+
+.tier {
+  background: var(--c-bg);
+  border-top: 1px solid var(--c-border-subtle);
+}
+
+.tierAlt {
+  background: var(--c-surface-deep);
+}
+
+.tierLabel {
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--c-orange);
+}
+
+.tierHeading {
+  font-family: var(--font-display);
+  font-size: var(--text-h2);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  margin: var(--space-3) 0 var(--space-12);
+  max-width: 20ch;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+.card {
+  background: var(--c-raised);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  box-shadow: var(--shadow-card);
+  transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+}
+.card:hover {
+  transform: translateY(-2px) scale(1.02);
+  border-color: var(--c-orange-border);
+  background: var(--c-surface-high);
+}
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-h4);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--c-bone);
+}
+
+.price {
+  font-family: var(--font-display);
+  font-size: var(--text-h3);
+  font-weight: 800;
+  color: var(--c-orange);
+  letter-spacing: -0.015em;
+}
+
+.priceNote {
+  font-family: var(--font-mono);
+  font-size: var(--text-body-sm);
+  font-weight: 500;
+  color: var(--c-ash);
+}
+
+.cardDesc {
+  font-size: var(--text-body-sm);
+  color: var(--c-bone-dim);
+  line-height: 1.6;
+}
+
+.productsNote {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.inlineLink {
+  color: var(--c-orange);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.ctaSection {
+  background: var(--c-surface-deep);
+  border-top: 1px solid var(--c-border-subtle);
+  text-align: center;
+}
+
+.ctaHeading {
+  font-family: var(--font-display);
+  font-size: var(--text-h2);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: var(--space-8);
+}
+
+@media (min-width: 768px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 1024px) {
+  .grid { grid-template-columns: repeat(3, 1fr); }
+}

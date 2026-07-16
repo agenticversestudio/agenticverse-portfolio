@@ -4,9 +4,10 @@ import { useEffect, useState } from 'react';
 import styles from './Navbar.module.css';
 
 const links = [
-  { label: 'Services', href: '#services' },
-  { label: 'Work', href: '#work' },
-  { label: 'About', href: '#about' },
+  { label: 'Services', href: '/services' },
+  { label: 'Products', href: '/products' },
+  { label: 'Work', href: '/#work' },
+  { label: 'About', href: '/#about' },
 ];
 
 export default function Navbar() {
@@ -25,7 +26,7 @@ export default function Navbar() {
   return (
     <header className={`${styles.nav} ${scrolled ? styles.scrolled : ''}`}>
       <div className={`container ${styles.inner}`}>
-        <a href="#top" className={styles.brand} onClick={close}>
+        <a href="/#top" className={styles.brand} onClick={close}>
           AgenticVerse<span className={styles.dot}>.</span>
         </a>
 
@@ -35,7 +36,7 @@ export default function Navbar() {
               {l.label}
             </a>
           ))}
-          <a href="#contact" className={`btn-primary ${styles.cta}`}>
+          <a href="/#contact" className={`btn-primary ${styles.cta}`}>
             Get started
           </a>
         </nav>
@@ -60,7 +61,7 @@ export default function Navbar() {
               {l.label}
             </a>
           ))}
-          <a href="#contact" className={`btn-primary ${styles.mobileCta}`} onClick={close}>
+          <a href="/#contact" className={`btn-primary ${styles.mobileCta}`} onClick={close}>
             Get started
           </a>
         </nav>

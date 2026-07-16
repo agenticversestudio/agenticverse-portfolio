@@ -1,10 +1,11 @@
 import styles from './Footer.module.css';
 
 const links = [
-  { label: 'Services', href: '#services' },
-  { label: 'Work', href: '#work' },
-  { label: 'About', href: '#about' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Services', href: '/services' },
+  { label: 'Products', href: '/products' },
+  { label: 'Work', href: '/#work' },
+  { label: 'About', href: '/#about' },
+  { label: 'Contact', href: '/#contact' },
 ];
 
 export default function Footer() {
@@ -12,7 +13,7 @@ export default function Footer() {
     <footer className={styles.footer}>
       <div className={`${styles.inner} container`}>
         <div className={styles.top}>
-          <a href="#top" className={styles.brand}>
+          <a href="/#top" className={styles.brand}>
             AgenticVerse<span className={styles.dot}>.</span>
           </a>
           <nav className={styles.links} aria-label="Footer">
