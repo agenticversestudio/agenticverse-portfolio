@@ -1,0 +1,30 @@
+.tabs {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.tab {
+  padding: 8px 18px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--c-hairline);
+  background: transparent;
+  color: var(--c-ash);
+  font-family: var(--font-body);
+  font-size: var(--text-body-sm);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.tab:hover {
+  border-color: var(--c-orange-border);
+  color: var(--c-bone);
+  background: var(--c-orange-soft);
+}
+
+.active {
+  background: var(--c-orange-soft);
+  border-color: var(--c-orange);
+  color: var(--c-orange);
+}

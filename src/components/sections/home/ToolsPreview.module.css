@@ -1,0 +1,117 @@
+.section {
+  background: var(--c-raised);
+  border-top: 1px solid var(--c-hairline);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: var(--space-16);
+}
+
+.title {
+  font-size: var(--text-h2);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin-top: var(--space-3);
+}
+
+.sub {
+  font-size: var(--text-body-lg);
+  color: var(--c-ash);
+  margin: var(--space-3) auto 0;
+  max-width: 440px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+  margin-bottom: var(--space-12);
+}
+
+.card {
+  padding: var(--space-8);
+  background: var(--c-bg);
+  border: 1px solid var(--c-hairline);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  transition: all var(--transition-base);
+}
+
+.card:hover {
+  border-color: var(--c-orange-border);
+  transform: translateY(-2px);
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.icon {
+  font-size: 1.75rem;
+  line-height: 1;
+}
+
+.tag {
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--c-ash);
+  background: var(--c-border-subtle);
+  border: 1px solid var(--c-hairline);
+  border-radius: var(--radius-pill);
+  padding: 3px 8px;
+}
+
+.cardTitle {
+  font-size: var(--text-h4);
+  color: var(--c-bone);
+  margin: 0;
+}
+
+.cardDesc {
+  font-size: var(--text-body-sm);
+  color: var(--c-ash);
+  line-height: 1.7;
+  margin: 0;
+  flex: 1;
+}
+
+.tryBtn {
+  font-size: var(--text-body-sm);
+  font-weight: 600;
+  color: var(--c-orange);
+  text-decoration: none;
+  transition: opacity var(--transition-fast);
+}
+
+.tryBtn:hover {
+  opacity: 0.7;
+}
+
+.soon {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  color: var(--c-ash);
+  background: var(--c-border-subtle);
+  border: 1px solid var(--c-hairline);
+  border-radius: var(--radius-pill);
+  padding: 4px 12px;
+  align-self: flex-start;
+}
+
+.cta {
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

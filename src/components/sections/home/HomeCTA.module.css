@@ -1,0 +1,36 @@
+.cta {
+  background: var(--c-raised);
+  border-top: 1px solid var(--c-hairline);
+}
+
+.inner {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--space-12) 0;
+}
+
+.headline {
+  font-size: var(--text-h1);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-top: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+.sub {
+  font-size: var(--text-body-lg);
+  color: var(--c-ash);
+  line-height: 1.7;
+  margin-bottom: var(--space-8);
+}
+
+.actions {
+  display: flex;
+  gap: var(--space-4);
+  justify-content: center;
+  flex-wrap: wrap;
+}

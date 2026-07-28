@@ -1,0 +1,216 @@
+.hero {
+  padding: var(--space-24) 0 var(--space-16);
+  background: var(--c-raised);
+  border-bottom: 1px solid var(--c-hairline);
+}
+
+.h1 {
+  font-size: var(--text-h1);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin: var(--space-3) 0 var(--space-4);
+}
+
+.sub {
+  font-size: var(--text-body-lg);
+  color: var(--c-ash);
+  max-width: 440px;
+  line-height: 1.7;
+}
+
+.filterRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-10);
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.count {
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  color: var(--c-ash);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-6);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--c-raised);
+  border: 1px solid var(--c-hairline);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  transition: all var(--transition-base);
+}
+
+.card:hover {
+  border-color: var(--c-orange-border);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.featured {
+  grid-column: 1 / -1;
+}
+
+.cardImage {
+  height: 200px;
+  background: linear-gradient(135deg, var(--c-surface-deep), var(--c-raised));
+  border-bottom: 1px solid var(--c-hairline);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.featured .cardImage { height: 280px; }
+
+.cardEmoji { font-size: 3.5rem; }
+.featured .cardEmoji { font-size: 5rem; }
+
+.featuredBadge {
+  position: absolute;
+  top: var(--space-4);
+  right: var(--space-4);
+  background: var(--c-orange);
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+}
+
+.cardBody {
+  padding: var(--space-6) var(--space-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.cardMeta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.industry {
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--c-orange);
+}
+
+.timeline {
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  color: var(--c-ash);
+}
+
+.cardTitle {
+  font-size: var(--text-h3);
+  color: var(--c-bone);
+  margin: 0;
+}
+
+.cardTagline {
+  font-size: var(--text-body-sm);
+  color: var(--c-ash);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.cats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.cat {
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--c-hairline);
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  color: var(--c-ash);
+  text-transform: capitalize;
+}
+
+.results {
+  display: flex;
+  gap: var(--space-8);
+  padding: var(--space-4) 0;
+  border-top: 1px solid var(--c-hairline);
+  border-bottom: 1px solid var(--c-hairline);
+  margin: var(--space-2) 0;
+}
+
+.result { display: flex; flex-direction: column; gap: 2px; }
+
+.resultVal {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.5rem;
+  color: var(--c-bone);
+}
+
+.resultMetric {
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--c-ash);
+}
+
+.cta {
+  font-size: var(--text-body-sm);
+  font-weight: 600;
+  color: var(--c-orange);
+}
+
+.empty {
+  text-align: center;
+  color: var(--c-ash);
+  padding: var(--space-16) 0;
+}
+
+.ctaBand {
+  padding: var(--space-24) 0;
+  background: var(--c-raised);
+  border-top: 1px solid var(--c-hairline);
+  text-align: center;
+}
+
+.ctaTitle {
+  font-size: var(--text-h2);
+  letter-spacing: -0.02em;
+  margin-bottom: var(--space-3);
+}
+
+.ctaSub {
+  color: var(--c-ash);
+  margin-bottom: var(--space-8);
+}
+
+.ctaActions {
+  display: flex;
+  gap: var(--space-4);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .grid { grid-template-columns: 1fr; }
+  .featured { grid-column: auto; }
+}

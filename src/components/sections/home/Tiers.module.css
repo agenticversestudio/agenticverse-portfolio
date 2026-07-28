@@ -1,0 +1,145 @@
+.header {
+  text-align: center;
+  margin-bottom: var(--space-16);
+}
+
+.title {
+  font-size: var(--text-h1);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-top: var(--space-3);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+}
+
+.card {
+  background: var(--c-raised);
+  border: 1px solid var(--c-hairline);
+  border-radius: var(--radius-lg);
+  padding: var(--space-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  transition: border-color var(--transition-base), transform var(--transition-base);
+}
+
+.card:hover {
+  border-color: var(--tier-color, var(--c-orange-border));
+  transform: translateY(-4px);
+}
+
+.cardTop {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.numRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.num {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.1em;
+  color: var(--c-ash);
+  text-transform: uppercase;
+}
+
+.cardTitle {
+  font-size: var(--text-h3);
+  color: var(--c-bone);
+  margin: 0;
+}
+
+.cardDesc {
+  font-size: var(--text-body-sm);
+  color: var(--c-ash);
+  line-height: 1.7;
+  margin: 0;
+}
+
+.items {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  flex: 1;
+  padding: 0;
+  margin: 0;
+}
+
+.item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  font-size: var(--text-body-sm);
+  color: var(--c-bone-dim);
+}
+
+.check {
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.cardBottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--c-hairline);
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.price {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.priceLabel {
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  color: var(--c-ash);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.priceValue {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-body);
+  color: var(--c-bone);
+}
+
+.cta {
+  font-weight: 600;
+  font-size: var(--text-body-sm);
+  text-decoration: none;
+  transition: opacity var(--transition-fast);
+}
+
+.cta:hover {
+  opacity: 0.7;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

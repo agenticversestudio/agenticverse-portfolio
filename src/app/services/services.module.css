@@ -1,0 +1,335 @@
+.hero {
+  padding: var(--space-24) 0 var(--space-16);
+  background: var(--c-raised);
+  border-bottom: 1px solid var(--c-hairline);
+}
+
+.h1 {
+  font-size: var(--text-h1);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin: var(--space-3) 0 var(--space-4);
+}
+
+.sub {
+  font-size: var(--text-body-lg);
+  color: var(--c-ash);
+  max-width: 560px;
+  line-height: 1.7;
+}
+
+.servicesList {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.serviceBlock {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-16);
+  padding: var(--space-20) 0;
+  border-bottom: 1px solid var(--c-hairline);
+  align-items: start;
+}
+
+.serviceBlock:last-child { border-bottom: none; }
+
+.serviceLeft {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.serviceIcon {
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.serviceTitle {
+  font-size: var(--text-h2);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.serviceTagline {
+  font-size: var(--text-h4);
+  color: var(--c-ash);
+  font-weight: 400;
+  margin: 0;
+}
+
+.serviceDesc {
+  font-size: var(--text-body);
+  color: var(--c-ash);
+  line-height: 1.7;
+  margin: 0;
+}
+
+.servicePrice {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--space-4) var(--space-5);
+  background: var(--c-raised);
+  border: 1px solid var(--c-hairline);
+  border-radius: var(--radius-md);
+  width: fit-content;
+}
+
+.priceLbl {
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  color: var(--c-ash);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.priceVal {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-h4);
+  color: var(--c-bone);
+}
+
+.serviceRight {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  padding-top: var(--space-2);
+}
+
+.deliverables, .techStack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.delTitle {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--c-ash);
+  margin: 0;
+}
+
+.delList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.delItem {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  font-size: var(--text-body-sm);
+  color: var(--c-bone-dim);
+}
+
+.delCheck {
+  color: var(--c-orange);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.techTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.techTag {
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--c-hairline);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--c-ash);
+  background: var(--c-border-subtle);
+}
+
+/* Form Section */
+.formSection {
+  padding: var(--space-32) 0;
+  background: var(--c-raised);
+  border-top: 1px solid var(--c-hairline);
+}
+
+.formLayout {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: var(--space-20);
+  align-items: start;
+}
+
+.formLeft {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  position: sticky;
+  top: 100px;
+}
+
+.formTitle {
+  font-size: var(--text-h2);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin: var(--space-3) 0 0;
+}
+
+.formSub {
+  font-size: var(--text-body);
+  color: var(--c-ash);
+  line-height: 1.7;
+  margin: 0;
+}
+
+.promise {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.promiseItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--text-body-sm);
+  color: var(--c-ash);
+}
+
+.formRight {
+  background: var(--c-bg);
+  border: 1px solid var(--c-hairline);
+  border-radius: var(--radius-lg);
+  padding: var(--space-8);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.row2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.field label {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--c-ash);
+}
+
+.field input,
+.field select,
+.field textarea {
+  background: var(--c-raised);
+  border: 1px solid var(--c-hairline);
+  border-radius: var(--radius-md);
+  padding: 12px var(--space-4);
+  color: var(--c-bone);
+  font-family: var(--font-body);
+  font-size: var(--text-body-sm);
+  transition: border-color var(--transition-fast);
+  width: 100%;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: var(--c-ash);
+  opacity: 0.6;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--c-orange-border);
+}
+
+.field select option {
+  background: var(--c-raised);
+  color: var(--c-bone);
+}
+
+.field textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* Success state */
+.success {
+  text-align: center;
+  padding: var(--space-16) var(--space-8);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.successIcon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: rgba(34, 197, 94, 0.1);
+  border: 1px solid rgba(34, 197, 94, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: #4ade80;
+  line-height: 1;
+}
+
+.success h3 {
+  font-size: var(--text-h3);
+  color: var(--c-bone);
+}
+
+.success p {
+  font-size: var(--text-body-sm);
+  color: var(--c-ash);
+  max-width: 360px;
+  line-height: 1.6;
+}
+
+.resetBtn {
+  background: transparent;
+  border: 1px solid var(--c-hairline);
+  border-radius: var(--radius-pill);
+  padding: 10px var(--space-6);
+  color: var(--c-ash);
+  font-size: var(--text-body-sm);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.resetBtn:hover {
+  border-color: var(--c-orange-border);
+  color: var(--c-bone);
+}
+
+@media (max-width: 900px) {
+  .serviceBlock { grid-template-columns: 1fr; gap: var(--space-8); }
+  .formLayout { grid-template-columns: 1fr; }
+  .formLeft { position: static; }
+  .row2 { grid-template-columns: 1fr; }
+}

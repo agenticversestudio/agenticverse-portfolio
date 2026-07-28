@@ -1,0 +1,296 @@
+.hero {
+  padding: var(--space-24) 0 var(--space-20);
+  background: var(--c-raised);
+  border-bottom: 1px solid var(--c-hairline);
+}
+
+.h1 {
+  font-size: var(--text-h1);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin: var(--space-4) 0 0;
+}
+
+.mission { background: var(--c-bg); }
+
+.missionLayout {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: var(--space-16);
+  align-items: start;
+}
+
+.missionTitle {
+  font-size: var(--text-h2);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin: var(--space-3) 0 0;
+}
+
+.missionBody {
+  font-size: var(--text-body-lg);
+  color: var(--c-ash);
+  line-height: 1.8;
+  margin: 0 0 var(--space-4);
+}
+
+.secTitle {
+  font-size: var(--text-h2);
+  letter-spacing: -0.02em;
+  margin: var(--space-3) 0 var(--space-12);
+}
+
+/* Beliefs */
+.beliefs {
+  background: var(--c-raised);
+  border-top: 1px solid var(--c-hairline);
+}
+
+.beliefGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-5);
+}
+
+.beliefCard {
+  padding: var(--space-6);
+  background: var(--c-bg);
+  border: 1px solid var(--c-hairline);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  transition: border-color var(--transition-base);
+}
+
+.beliefCard:hover { border-color: var(--c-orange-border); }
+
+.beliefIcon { font-size: 1.75rem; }
+
+.beliefTitle {
+  font-size: var(--text-h4);
+  color: var(--c-bone);
+  margin: 0;
+}
+
+.beliefDesc {
+  font-size: var(--text-body-sm);
+  color: var(--c-ash);
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Wings */
+.wings { background: var(--c-bg); border-top: 1px solid var(--c-hairline); }
+
+.wingGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-6);
+}
+
+.wingCard {
+  padding: var(--space-8);
+  background: var(--c-raised);
+  border: 1px solid var(--c-hairline);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  transition: border-color var(--transition-base);
+}
+
+.wingCard:hover { border-color: var(--c-orange-border); }
+
+.wingName {
+  font-size: var(--text-h3);
+  color: var(--c-bone);
+  margin: 0;
+}
+
+.wingRole {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--c-orange);
+  margin: 0;
+}
+
+.wingDesc {
+  font-size: var(--text-body-sm);
+  color: var(--c-ash);
+  line-height: 1.7;
+  margin: 0;
+  flex: 1;
+}
+
+.wingTech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.techTag {
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--c-hairline);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--c-ash);
+  background: var(--c-border-subtle);
+}
+
+/* Founder */
+.founder {
+  background: var(--c-raised);
+  border-top: 1px solid var(--c-hairline);
+}
+
+.founderLayout {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: var(--space-12);
+  align-items: start;
+}
+
+.founderCard {
+  background: var(--c-bg);
+  border: 1px solid var(--c-hairline);
+  border-radius: var(--radius-lg);
+  padding: var(--space-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.founderAvatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--c-orange-soft);
+  border: 2px solid var(--c-orange-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 2rem;
+  color: var(--c-orange);
+}
+
+.founderName {
+  font-size: var(--text-h3);
+  color: var(--c-bone);
+  margin: 0;
+}
+
+.founderRole {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--c-orange);
+  margin: 0;
+}
+
+.founderBio {
+  font-size: var(--text-body-sm);
+  color: var(--c-ash);
+  line-height: 1.7;
+  margin: 0;
+}
+
+.founderLinks {
+  display: flex;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.founderLink {
+  font-size: var(--text-body-sm);
+  font-weight: 600;
+  color: var(--c-orange);
+  text-decoration: none;
+  transition: opacity var(--transition-fast);
+}
+
+.founderLink:hover { opacity: 0.7; }
+
+.founderQuote {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.quote {
+  font-family: var(--font-display);
+  font-size: var(--text-h3);
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--c-bone-dim);
+  border-left: 3px solid var(--c-orange);
+  padding-left: var(--space-6);
+  margin: 0;
+}
+
+.capTitle {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--c-ash);
+  margin: 0 0 var(--space-4);
+}
+
+.capList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.capItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--text-body-sm);
+  color: var(--c-bone-dim);
+}
+
+.capDot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--c-orange);
+  flex-shrink: 0;
+}
+
+/* CTA band */
+.ctaBand {
+  padding: var(--space-24) 0;
+  background: var(--c-surface-deep);
+  border-top: 1px solid var(--c-hairline);
+  text-align: center;
+}
+
+.ctaTitle {
+  font-size: var(--text-h2);
+  letter-spacing: -0.02em;
+  margin-bottom: var(--space-8);
+}
+
+.ctaActions {
+  display: flex;
+  gap: var(--space-4);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 900px) {
+  .missionLayout, .wingGrid, .founderLayout { grid-template-columns: 1fr; }
+  .beliefGrid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 600px) {
+  .beliefGrid { grid-template-columns: 1fr; }
+}
