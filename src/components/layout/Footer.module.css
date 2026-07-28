@@ -1,15 +1,14 @@
 .footer {
   background: var(--c-surface-deep);
   border-top: 1px solid var(--c-hairline);
-  padding-top: var(--space-24);
-  padding-bottom: var(--space-12);
+  padding: var(--space-20) 0 var(--space-12);
   margin-top: auto;
 }
 
 .grid {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
-  gap: var(--space-16);
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: var(--space-12);
   padding-bottom: var(--space-16);
   border-bottom: 1px solid var(--c-hairline);
 }
@@ -28,14 +27,14 @@
 }
 
 .logoIcon {
-  font-size: 1.125rem;
+  font-size: 1.25rem;
   color: var(--c-orange);
 }
 
 .logoText {
   font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 1rem;
+  font-weight: 800;
+  font-size: 1.125rem;
   color: var(--c-bone);
 }
 
@@ -43,7 +42,7 @@
   font-size: var(--text-body-sm);
   color: var(--c-ash);
   line-height: 1.6;
-  max-width: 260px;
+  max-width: 320px;
   margin: 0;
 }
 
@@ -87,7 +86,7 @@
 .colTitle {
   font-family: var(--font-mono);
   font-size: 0.6875rem;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--c-ash);
@@ -131,7 +130,7 @@
 @media (max-width: 1024px) {
   .grid {
     grid-template-columns: 1fr 1fr 1fr;
-    gap: var(--space-10);
+    gap: var(--space-8);
   }
 
   .brand {
@@ -141,7 +140,7 @@
 
 @media (max-width: 640px) {
   .grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: var(--space-8);
   }
 

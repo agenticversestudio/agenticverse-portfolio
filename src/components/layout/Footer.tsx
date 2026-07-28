@@ -2,25 +2,18 @@ import Link from 'next/link';
 import styles from './Footer.module.css';
 
 const footerLinks = {
-  Products: [
-    { label: 'HotelOS', href: '/products/hotelos' },
-    { label: 'Content Factory', href: '/products/content-factory' },
-    { label: 'LeadBot', href: '/products/leadbot' },
+  Explore: [
     { label: 'Marketplace', href: '/marketplace' },
+    { label: 'Free Tools', href: '/tools' },
+    { label: 'Selected Work', href: '/portfolio' },
   ],
-  Services: [
-    { label: 'AI Agents', href: '/services#ai-agents' },
-    { label: 'Automation', href: '/services#automation' },
-    { label: 'Web Development', href: '/services#web-development' },
-    { label: 'SEO / GEO', href: '/services#seo-geo' },
+  'Build With Us': [
+    { label: 'Our Services', href: '/services' },
+    { label: 'Start a Project', href: '/contact' },
+    { label: 'Get in Touch', href: '/contact' },
   ],
   Company: [
-    { label: 'About', href: '/about' },
-    { label: 'Portfolio', href: '/portfolio' },
-    { label: 'Tools', href: '/tools' },
-    { label: 'Contact', href: '/contact' },
-  ],
-  Legal: [
+    { label: 'About Us', href: '/about' },
     { label: 'Privacy Policy', href: '/privacy' },
     { label: 'Terms of Service', href: '/terms' },
   ],
@@ -64,14 +57,14 @@ export default function Footer() {
     <footer className={styles.footer}>
       <div className="container">
         <div className={styles.grid}>
-          {/* Brand column */}
+          {/* Brand info */}
           <div className={styles.brand}>
             <Link href="/" className={styles.logo}>
               <span className={styles.logoIcon}>◉</span>
               <span className={styles.logoText}>AgenticVerse</span>
             </Link>
             <p className={styles.tagline}>
-              AI-first technology company building intelligent digital systems.
+              We build AI systems that take work off your team. Websites, automation, AI workers, and software.
             </p>
             <div className={styles.socials}>
               {socials.map(s => (
@@ -83,14 +76,16 @@ export default function Footer() {
             <p className={styles.email}>agenticversestudio@gmail.com</p>
           </div>
 
-          {/* Link columns */}
+          {/* Links grid */}
           {Object.entries(footerLinks).map(([group, links]) => (
             <div key={group} className={styles.col}>
               <h4 className={styles.colTitle}>{group}</h4>
               <ul className={styles.list}>
                 {links.map(link => (
-                  <li key={link.href}>
-                    <Link href={link.href} className={styles.footerLink}>{link.label}</Link>
+                  <li key={link.label}>
+                    <Link href={link.href} className={styles.footerLink}>
+                      {link.label}
+                    </Link>
                   </li>
                 ))}
               </ul>
@@ -99,8 +94,8 @@ export default function Footer() {
         </div>
 
         <div className={styles.bottom}>
-          <p className={styles.copy}>© 2026 AgenticVerse. All rights reserved.</p>
-          <p className={styles.madeIn}>Made in India 🇮🇳 · Powered by AI</p>
+          <p className={styles.copy}>&copy; 2026 AgenticVerse. All rights reserved.</p>
+          <p className={styles.madeIn}>Made in India 🇮🇳</p>
         </div>
       </div>
     </footer>

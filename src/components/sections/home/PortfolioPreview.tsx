@@ -1,81 +1,109 @@
 'use client';
-import { motion, useInView } from 'framer-motion';
-import { useRef } from 'react';
+
 import Link from 'next/link';
-import { caseStudies } from '@/lib/portfolio';
+import { ArrowRight, Image } from 'lucide-react';
 import styles from './PortfolioPreview.module.css';
 
 export default function PortfolioPreview() {
-  const ref = useRef<HTMLElement>(null);
-  const inView = useInView(ref, { once: true, margin: '-100px' });
-  const featured = caseStudies.find(c => c.featured);
-  const rest = caseStudies.filter(c => !c.featured).slice(0, 2);
-
   return (
-    <section ref={ref} className="section">
+    <section className={styles.portfolioSection}>
       <div className="container">
-        <motion.div
-          className={styles.header}
-          initial={{ opacity: 0, y: 24 }}
-          animate={inView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6 }}
-        >
-          <span className="eyebrow">Selected Work</span>
-          <h2 className={styles.title}>
-            We don&apos;t just build websites.
-            <br />
-            We build <span className="accent">systems</span>.
-          </h2>
-        </motion.div>
+        <div className={styles.header}>
+          <span className="eyebrow">Proof</span>
+          <h2 className={styles.title}>We don&apos;t just talk about systems. We build them.</h2>
+          <p className={styles.subtext}>
+            Real case studies from production systems we have designed, built, and deployed.
+          </p>
+        </div>
 
-        <div className={styles.layout}>
-          {featured && (
-            <motion.div
-              initial={{ opacity: 0, y: 32 }}
-              animate={inView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.6, delay: 0.2 }}
-            >
-              <Link href={`/portfolio/${featured.slug}`} className={styles.featuredCard}>
-                <div className={styles.featuredImage}>
-                  <span className={styles.featuredEmoji}>📊</span>
+        {/* Portfolio Showcase Layout */}
+        <div className={styles.showcaseGrid}>
+          {/* Giant Featured Case Study: HotelOS */}
+          <div className={styles.featuredCaseStudy}>
+            <div className={styles.featuredContent}>
+              <span className={styles.featuredLabel}>Featured Case Study</span>
+              <h3 className={styles.featuredTitle}>HotelOS</h3>
+              <p className={styles.featuredSubtitle}>
+                A complete digital operating system for small hotels, resorts, and homestays.
+              </p>
+              
+              <div className={styles.visualFrame}>
+                <div className={styles.browserHeader}>
+                  <span className={styles.dot} /><span className={styles.dot} /><span className={styles.dot} />
+                  <div className={styles.browserTitle}>hotelos-dashboard.png</div>
                 </div>
-                <div className={styles.featuredContent}>
-                  <div className={styles.cardMeta}>
-                    <span className="eyebrow">{featured.industry}</span>
+                <div className={styles.visualContent}>
+                  <div className={styles.mockUIGrid}>
+                    <div className={styles.mockPanelSide} />
+                    <div className={styles.mockPanelMain}>
+                      <div className={styles.mockTitleBar}>
+                        <span className={styles.mockAvatar}>Manager</span>
+                        <div className={styles.mockStatus}>Active Role</div>
+                      </div>
+                      <div className={styles.mockStatsRow}>
+                        <div className={styles.statBox}>Bookings: <strong>142</strong></div>
+                        <div className={styles.statBox}>Occupancy: <strong>88%</strong></div>
+                      </div>
+                    </div>
                   </div>
-                  <h3 className={styles.featuredTitle}>{featured.title}</h3>
-                  <p className={styles.featuredDesc}>{featured.tagline}</p>
-                  <div className={styles.tags}>
-                    {featured.categories.map(c => <span key={c} className={styles.tag}>{c}</span>)}
-                  </div>
-                  <span className={styles.viewMore}>View Case Study &rarr;</span>
                 </div>
+              </div>
+
+              <div className={styles.moduleTags}>
+                <span>Booking Desk</span>
+                <span>Room Manager</span>
+                <span>GST Billing Invoices</span>
+                <span>Daily P&amp;L Reports</span>
+              </div>
+
+              <Link href="/portfolio/hotelos" className={styles.featuredCta}>
+                Read Case Study <ArrowRight size={14} />
               </Link>
-            </motion.div>
-          )}
+            </div>
+          </div>
 
-          <div className={styles.restGrid}>
-            {rest.map((cs, i) => (
-              <motion.div
-                key={cs.slug}
-                initial={{ opacity: 0, y: 32 }}
-                animate={inView ? { opacity: 1, y: 0 } : {}}
-                transition={{ duration: 0.6, delay: 0.3 + i * 0.1 }}
-                className={styles.restWrapper}
-              >
-                <Link href={`/portfolio/${cs.slug}`} className={styles.restCard}>
-                  <span className={styles.restEmoji}>🛠️</span>
-                  <h3 className={styles.restTitle}>{cs.title}</h3>
-                  <p className={styles.restDesc}>{cs.tagline}</p>
-                  <span className={styles.viewMore}>View &rarr;</span>
-                </Link>
-              </motion.div>
-            ))}
+          {/* Two smaller case study panels */}
+          <div className={styles.smallCaseStudies}>
+            {/* IMS-ERP */}
+            <div className={styles.smallCard}>
+              <span className={styles.smallCategory}>Operations</span>
+              <h3 className={styles.smallCardTitle}>IMS-ERP</h3>
+              <p className={styles.smallCardDesc}>
+                Inventory, purchase orders, sales bills and real-time sync backed by Google Sheets and Apps Script.
+              </p>
+              <div className={styles.capabilityTags}>
+                <span>Inventory Control</span>
+                <span>Sales &amp; Billing</span>
+                <span>Razorpay Sync</span>
+              </div>
+              <Link href="/portfolio/ims-erp" className={styles.smallCta}>
+                View Case Study &rarr;
+              </Link>
+            </div>
+
+            {/* Custom Web Presence */}
+            <div className={styles.smallCard}>
+              <span className={styles.smallCategory}>Marketing &amp; Design</span>
+              <h3 className={styles.smallCardTitle}>AgenticVerse.in</h3>
+              <p className={styles.smallCardDesc}>
+                High-performance, SEO/GEO-optimized company platform built with Next.js and custom CSS Modules.
+              </p>
+              <div className={styles.capabilityTags}>
+                <span>Design System v2.0</span>
+                <span>Next.js 15 App</span>
+                <span>Framer Transitions</span>
+              </div>
+              <Link href="/portfolio/agenticverse-website" className={styles.smallCta}>
+                View Case Study &rarr;
+              </Link>
+            </div>
           </div>
         </div>
 
-        <div className={styles.cta}>
-          <Link href="/portfolio" className="btn-secondary">View All Work &rarr;</Link>
+        <div className={styles.sectionFooter}>
+          <Link href="/portfolio" className="btn-secondary">
+            Browse All Case Studies
+          </Link>
         </div>
       </div>
     </section>

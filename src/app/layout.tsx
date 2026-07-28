@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
+import { ThemeProvider } from '@/components/theme/ThemeProvider';
 
 export const metadata: Metadata = {
   title: {
@@ -24,11 +25,30 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              try {
+                var saved = localStorage.getItem('theme');
+                var active = saved;
+                if (!saved || saved === 'system') {
+                  active = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+                }
+                document.documentElement.setAttribute('data-theme', active);
+                document.documentElement.style.colorScheme = active;
+              } catch (e) {}
+            `,
+          }}
+        />
+      </head>
       <body>
-        <Navbar />
-        <main style={{ paddingTop: '68px' }}>{children}</main>
-        <Footer />
+        <ThemeProvider>
+          <Navbar />
+          <main style={{ paddingTop: '68px' }}>{children}</main>
+          <Footer />
+        </ThemeProvider>
       </body>
     </html>
   );

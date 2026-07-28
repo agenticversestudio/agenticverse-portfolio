@@ -1,113 +1,149 @@
 'use client';
+
 import { motion } from 'framer-motion';
 import Link from 'next/link';
+import { useTheme } from '@/components/theme/ThemeProvider';
+import { Send, CheckCircle2, MessageSquare, Database, ArrowRight } from 'lucide-react';
 import styles from './Hero.module.css';
 
 export default function Hero() {
+  const { theme } = useTheme();
+
   return (
     <section className={styles.hero}>
-      {/* Background grid */}
-      <div className={styles.grid} aria-hidden />
+      {/* Subtle backdrop grid */}
+      <div className={styles.gridOverlay} aria-hidden />
 
       <div className={`container ${styles.inner}`}>
+        {/* Left Content Side */}
         <motion.div
           className={styles.content}
-          initial={{ opacity: 0, y: 32 }}
+          initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
         >
-          <span className="eyebrow">AI &bull; AUTOMATION &bull; SOFTWARE</span>
+          <span className="eyebrow" style={{ letterSpacing: '0.14em' }}>
+            AI &bull; AUTOMATION &bull; SOFTWARE
+          </span>
 
           <h1 className={styles.headline}>
-            Building <span className="accent">Intelligent</span> Systems
+            We build <span className="accent">AI systems</span>
             <br />
-            For The Next Generation
+            that take work
             <br />
-            of Business
+            off your team.
           </h1>
 
           <p className={styles.sub}>
-            AgenticVerse builds AI agents, automation systems, websites
-            and scalable software products that work 24/7.
+            Websites, automation, AI workers and business software designed around how your business actually works.
           </p>
 
           <div className={styles.actions}>
-            <Link href="/contact" className="btn-primary">Start a Project &rarr;</Link>
-            <Link href="/marketplace" className="btn-secondary">Explore Marketplace</Link>
+            <Link href="/contact" className="btn-primary">
+              Start a Project <ArrowRight size={16} style={{ marginLeft: '6px' }} />
+            </Link>
+            <a href="#solutions" className="btn-secondary">
+              See What We Build ↓
+            </a>
           </div>
 
-          <div className={styles.trust}>
-            <span className={styles.trustLabel}>Built for</span>
-            {['Businesses', 'Creators', 'Enterprises'].map(t => (
-              <span key={t} className={styles.trustChip}>{t}</span>
-            ))}
+          <div className={styles.benefits}>
+            <div className={styles.benefitItem}>
+              <CheckCircle2 size={16} className={styles.benefitIcon} />
+              <span>Save time</span>
+            </div>
+            <div className={styles.benefitItem}>
+              <CheckCircle2 size={16} className={styles.benefitIcon} />
+              <span>Get more leads</span>
+            </div>
+            <div className={styles.benefitItem}>
+              <CheckCircle2 size={16} className={styles.benefitIcon} />
+              <span>Automate operations</span>
+            </div>
           </div>
         </motion.div>
 
+        {/* Right System Flow Visual (Instead of abstract blobs) */}
         <motion.div
           className={styles.visual}
-          initial={{ opacity: 0, x: 40 }}
+          initial={{ opacity: 0, x: 24 }}
           animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.8, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-          aria-hidden
+          transition={{ duration: 0.7, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
         >
-          <div className={styles.osCard}>
-            <div className={styles.osHeader}>
-              <div className={styles.osDots}>
+          <div className={styles.flowCard}>
+            <div className={styles.flowCardHeader}>
+              <div className={styles.dots}>
                 <span /><span /><span />
               </div>
-              <span className={styles.osTitle}>AGENTICVERSE OS</span>
+              <span className={styles.flowCardTitle}>SYSTEM WORKFLOW</span>
+              <span className={styles.pulseNode}>● Live</span>
             </div>
-            <div className={styles.osFlow}>
-              {[
-                { icon: '🤖', label: 'AI Agent', color: 'var(--c-orange)' },
-                { icon: '⚡', label: 'Automation', color: '#a78bfa' },
-                { icon: '🛠️', label: 'Business System', color: '#34d399' },
-                { icon: '📈', label: 'Revenue', color: '#60a5fa' },
-              ].map((step, i) => (
-                <div key={step.label}>
-                  <motion.div
-                    className={styles.flowStep}
-                    initial={{ opacity: 0, x: -16 }}
-                    animate={{ opacity: 1, x: 0 }}
-                    transition={{ delay: 0.5 + i * 0.12, duration: 0.5, ease: 'easeOut' }}
-                  >
-                    <span className={styles.flowIcon}>{step.icon}</span>
-                    <span className={styles.flowLabel} style={{ color: step.color }}>{step.label}</span>
-                  </motion.div>
-                  {i < 3 && <div className={styles.flowArrow}>&darr;</div>}
+
+            <div className={styles.flowStages}>
+              {/* Step 1 */}
+              <div className={styles.stage}>
+                <div className={styles.stageIcon}>
+                  <MessageSquare size={16} />
                 </div>
-              ))}
+                <div className={styles.stageContent}>
+                  <div className={styles.stageLabel}>Customer Inquiry</div>
+                  <div className={styles.stageText}>"Can you qualify my project?"</div>
+                </div>
+              </div>
+
+              <div className={styles.flowConnector} />
+
+              {/* Step 2 */}
+              <div className={styles.stage}>
+                <div className={styles.stageIcon} style={{ borderColor: 'var(--c-orange)' }}>
+                  <span className={styles.orangeCore} />
+                </div>
+                <div className={styles.stageContent}>
+                  <div className={styles.stageLabel} style={{ color: 'var(--c-orange)' }}>AI Assistant</div>
+                  <div className={styles.stageText}>Analyzing budget and requirements...</div>
+                </div>
+              </div>
+
+              <div className={styles.flowConnector} />
+
+              {/* Step 3 */}
+              <div className={styles.stage}>
+                <div className={styles.stageIcon}>
+                  <CheckCircle2 size={16} style={{ color: '#4ade80' }} />
+                </div>
+                <div className={styles.stageContent}>
+                  <div className={styles.stageLabel}>Lead Qualified</div>
+                  <div className={styles.stageText} style={{ color: '#4ade80' }}>Budget matched ($10K+)</div>
+                </div>
+              </div>
+
+              <div className={styles.flowConnector} />
+
+              {/* Step 4 */}
+              <div className={styles.stage}>
+                <div className={styles.stageIcon}>
+                  <Database size={16} />
+                </div>
+                <div className={styles.stageContent}>
+                  <div className={styles.stageLabel}>CRM Updated</div>
+                  <div className={styles.stageText}>Lead logged &amp; follow-up sent</div>
+                </div>
+              </div>
+
+              <div className={styles.flowConnector} />
+
+              {/* Step 5 */}
+              <div className={styles.stage} style={{ border: '1px dashed var(--c-hairline)' }}>
+                <div className={styles.stageIcon}>
+                  <Send size={16} />
+                </div>
+                <div className={styles.stageContent}>
+                  <div className={styles.stageLabel}>Team Notified</div>
+                  <div className={styles.stageText}>Inquiry forwarded to dashboard</div>
+                </div>
+              </div>
             </div>
-            <div className={styles.osBadge}>Powered by AI &bull; 24/7</div>
           </div>
-
-          {/* Floating accent badges */}
-          <motion.div
-            className={`${styles.floatBadge} ${styles.floatBadge1}`}
-            animate={{ y: [0, -8, 0] }}
-            transition={{ duration: 3, repeat: Infinity, ease: 'easeInOut' }}
-          >
-            <span className={styles.dot} style={{ background: '#34d399' }} />AI Agents Active
-          </motion.div>
-          <motion.div
-            className={`${styles.floatBadge} ${styles.floatBadge2}`}
-            animate={{ y: [0, 8, 0] }}
-            transition={{ duration: 3.5, repeat: Infinity, ease: 'easeInOut', delay: 1 }}
-          >
-            <span className={styles.dot} style={{ background: 'var(--c-orange)' }} />n8n Workflows Running
-          </motion.div>
-        </motion.div>
-      </div>
-
-      <div className={styles.scrollHint} aria-hidden>
-        <motion.div
-          animate={{ y: [0, 8, 0] }}
-          transition={{ duration: 1.5, repeat: Infinity }}
-        >
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-            <path d="M10 4v12M5 11l5 5 5-5" stroke="var(--c-ash)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-          </svg>
         </motion.div>
       </div>
     </section>
