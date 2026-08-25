@@ -89,10 +89,12 @@
 }
 
 .logoAgency {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  color: var(--c-orange);
-  letter-spacing: 0.05em;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.1875rem;
+  color: var(--c-bone);
+  letter-spacing: -0.025em;
+  line-height: 1;
 }
 
 /* ===== DESKTOP NAV ===== */

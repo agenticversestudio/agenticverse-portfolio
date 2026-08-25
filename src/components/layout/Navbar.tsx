@@ -74,8 +74,6 @@ export default function Navbar() {
               style={{ width: '32px', height: '32px', objectFit: 'contain' }}
             />
             <div className={styles.logoText}>
-              <span className={styles.logoName}>Jaggu</span>
-              <span className={styles.logoDivider}>/</span>
               <span className={styles.logoAgency}>AgenticVerse</span>
             </div>
           </Link>

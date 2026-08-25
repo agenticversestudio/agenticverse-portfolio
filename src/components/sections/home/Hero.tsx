@@ -72,8 +72,8 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.65, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
           >
-            Hi, I&apos;m{' '}
-            <span className={styles.nameAccent}>Jaggu.</span>
+            Building India&apos;s{' '}
+            <span className={styles.nameAccent}>AI Empire.</span>
           </motion.h1>
 
           <motion.p
@@ -82,8 +82,7 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
           >
-            Building India&apos;s <span className="accent">AI Empire</span> from Odisha —
-            one vibe-coded system at a time.
+            Custom AI Agents, Autonomous Workflows &amp; Full-Stack Software Platforms.
           </motion.p>
 
           <motion.p
@@ -155,7 +154,7 @@ export default function Hero() {
                 <span className={styles.dotYellow} />
                 <span className={styles.dotGreen} />
               </div>
-              <span className={styles.terminalTitle}>jaggu@agenticverse:~/empire</span>
+              <span className={styles.terminalTitle}>system@agenticverse:~/empire</span>
               <span className={styles.liveIndicator}>
                 <span className={styles.livePulse} aria-hidden />
                 LIVE
