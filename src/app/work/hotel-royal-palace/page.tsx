@@ -146,6 +146,56 @@ export default function HotelRoyalPalaceCaseStudy() {
           </div>
         </section>
 
+        {/* Visual Showcase Gallery */}
+        <section className={styles.section}>
+          <span className="eyebrow eyebrow-orange">Visual Showcase</span>
+          <h2 className={styles.sectionTitle}>Real live interfaces</h2>
+          <div className={styles.galleryGrid}>
+            <div className={styles.galleryCard}>
+              <div className={styles.galleryBar}>
+                <span>thehotelroyalpalace.com — Homepage</span>
+              </div>
+              <img
+                src="/images/hotel-royal-palace/homepage-full.png"
+                alt="Hotel Royal Palace Homepage"
+                className={styles.galleryImg}
+              />
+            </div>
+            <div className={styles.galleryRow}>
+              <div className={styles.galleryCard}>
+                <div className={styles.galleryBar}>
+                  <span>Rooms & Amenities</span>
+                </div>
+                <img
+                  src="/images/hotel-royal-palace/rooms.png"
+                  alt="Hotel Royal Palace Rooms"
+                  className={styles.galleryImg}
+                />
+              </div>
+              <div className={styles.galleryCard}>
+                <div className={styles.galleryBar}>
+                  <span>The Royal Leaf Restaurant</span>
+                </div>
+                <img
+                  src="/images/hotel-royal-palace/restaurant.png"
+                  alt="Hotel Royal Palace Restaurant"
+                  className={styles.galleryImg}
+                />
+              </div>
+              <div className={styles.galleryCard}>
+                <div className={styles.galleryBar}>
+                  <span>Direct Booking Engine</span>
+                </div>
+                <img
+                  src="/images/hotel-royal-palace/booking.png"
+                  alt="Hotel Royal Palace Booking Engine"
+                  className={styles.galleryImg}
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* Tech stack */}
         <section className={styles.section}>
           <span className="eyebrow eyebrow-violet">Tech Stack</span>

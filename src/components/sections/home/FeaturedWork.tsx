@@ -124,33 +124,12 @@ export default function FeaturedWork() {
                   thehotelroyalpalace.com
                 </div>
               </div>
-              <div className={styles.browserContent}>
-                {/* Mock hotel UI */}
-                <div className={styles.mockHero}>
-                  <div className={styles.mockHeroText}>
-                    <div className={styles.mockBrandBar} />
-                    <div className={styles.mockHeroH} />
-                    <div className={styles.mockHeroSub} />
-                  </div>
-                </div>
-                <div className={styles.mockBookingWidget}>
-                  <div className={styles.mockWidgetTitle}>Book Your Stay</div>
-                  <div className={styles.mockInputRow}>
-                    <div className={styles.mockInput}><span>Check-In</span></div>
-                    <div className={styles.mockInput}><span>Check-Out</span></div>
-                    <div className={styles.mockInput}><span>Guests</span></div>
-                  </div>
-                  <div className={styles.mockBookBtn}>Search Rooms</div>
-                </div>
-                <div className={styles.mockRoomsRow}>
-                  {['Deluxe Room', 'Executive Suite', 'Banquet Hall'].map((r) => (
-                    <div key={r} className={styles.mockRoomCard}>
-                      <div className={styles.mockRoomImg} />
-                      <div className={styles.mockRoomName}>{r}</div>
-                      <div className={styles.mockRoomPrice} />
-                    </div>
-                  ))}
-                </div>
+              <div className={styles.browserContent} style={{ padding: 0, overflow: 'hidden', height: '360px' }}>
+                <img
+                  src="/images/hotel-royal-palace/homepage-full.png"
+                  alt="Hotel Royal Palace Live Website"
+                  style={{ width: '100%', height: 'auto', display: 'block', objectFit: 'cover', objectPosition: 'top' }}
+                />
               </div>
             </div>
 

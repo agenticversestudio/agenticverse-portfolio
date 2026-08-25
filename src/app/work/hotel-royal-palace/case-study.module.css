@@ -216,6 +216,46 @@
 }
 .stackDetail { font-size: var(--text-body-sm); color: var(--c-bone-dim); }
 
+/* ===== GALLERY SHOWCASE ===== */
+.galleryGrid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.galleryCard {
+  background: #080710;
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+.galleryBar {
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+  background: rgba(255, 255, 255, 0.03);
+  border-bottom: 1px solid var(--c-border-subtle);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--c-ash);
+  letter-spacing: 0.04em;
+}
+
+.galleryImg {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.galleryRow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+}
+
 /* End CTA */
 .endCta {
   background: var(--c-raised);
@@ -235,6 +275,7 @@
   .metricsGrid  { grid-template-columns: repeat(2, 1fr); }
   .challengeGrid { grid-template-columns: 1fr; }
   .featuresGrid  { grid-template-columns: repeat(2, 1fr); }
+  .galleryRow    { grid-template-columns: 1fr; }
 }
 @media (max-width: 640px) {
   .metricsGrid  { grid-template-columns: repeat(2, 1fr); }
