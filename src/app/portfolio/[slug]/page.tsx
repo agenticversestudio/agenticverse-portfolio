@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { notFound } from 'next/navigation';
+import { notFound, redirect } from 'next/navigation';
 import Link from 'next/link';
 import { getCaseStudy, caseStudies, categoryLabels } from '@/lib/portfolio';
 import styles from './casestudy.module.css';
@@ -21,6 +21,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function CaseStudyPage({ params }: Props) {
   const { slug } = await params;
+  if (slug === 'hotel-royal-palace') {
+    redirect('/work/hotel-royal-palace');
+  }
   const cs = getCaseStudy(slug);
   if (!cs) notFound();
 

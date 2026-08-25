@@ -51,7 +51,7 @@ export default function ContactClient() {
                   <span className={styles.contactIcon}>🇮🇳</span>
                   <div>
                     <div className={styles.contactLabel}>Location</div>
-                    <span className={styles.contactValue}>India (Serving Global)</span>
+                    <span className={styles.contactValue}>Bargarh, Odisha, India (Serving Global)</span>
                   </div>
                 </div>
               </div>
@@ -61,8 +61,8 @@ export default function ContactClient() {
                 <div className={styles.expectList}>
                   {[
                     ['⏱️', '24hr response', 'We review every inquiry same-day.'],
-                    ['🎯', 'Honest assessment', 'We tell you if the project is right for us.'],
-                    ['💬', 'No sales call', 'We discuss over email or meet when it makes sense.'],
+                    ['🎯', 'Honest assessment', 'Direct access to Jaggu — honest feedback.'],
+                    ['💬', 'No sales call', 'We discuss over email or WhatsApp.'],
                   ].map(([icon, title, desc]) => (
                     <div key={title as string} className={styles.expectItem}>
                       <span className={styles.expectIcon}>{icon}</span>
@@ -80,7 +80,7 @@ export default function ContactClient() {
                 <div className={styles.quickLinks}>
                   {[
                     { label: 'Browse Products', href: '/marketplace' },
-                    { label: 'See Portfolio', href: '/portfolio' },
+                    { label: 'See Work / Arsenal', href: '/work' },
                     { label: 'View Services', href: '/services' },
                   ].map(l => (
                     <Link key={l.href} href={l.href} className={styles.quickLink}>{l.label} &rarr;</Link>

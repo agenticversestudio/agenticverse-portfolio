@@ -68,14 +68,14 @@ export default function ServicesPageClient() {
             <div className={styles.heroContent}>
               <span className="eyebrow">Services &amp; Capabilities</span>
               <h1 className={styles.h1}>
-                We build the systems
+                I build the systems
                 <br />
                 that move your
                 <br />
                 business forward.
               </h1>
               <p className={styles.sub}>
-                From intelligent agents to websites, automation and business systems — we connect technology to real business outcomes.
+                From custom AI agents to full-stack web platforms, workflow automation, and GEO search rankings — built by Jaggu for real business outcomes.
               </p>
               <div className={styles.heroActions}>
                 <a href="#brief" className="btn-primary">
