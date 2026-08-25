@@ -6,20 +6,20 @@ import { ThemeProvider } from '@/components/theme/ThemeProvider';
 
 export const metadata: Metadata = {
   title: {
-    default: 'AgenticVerse — AI Agents, Automation & Software Products',
+    default: 'AgenticVerse — Building India\'s AI Empire',
     template: '%s | AgenticVerse',
   },
   description:
-    'AgenticVerse builds custom AI agents, automation workflows, web applications, and SaaS products for businesses. AI-first technology company based in India.',
-  keywords: ['AI agents', 'automation', 'n8n', 'Next.js', 'SaaS', 'India', 'AgenticVerse'],
+    'Jaggu (Jagatmohan Padhan) — Founder of AgenticVerse. 10+ years building custom AI agents, automation systems, SaaS products, and software platforms. Based in Odisha, India.',
+  keywords: ['AI agents', 'automation', 'n8n', 'Next.js', 'SaaS', 'India', 'AgenticVerse', 'Jaggu', 'Jagatmohan', 'vibe coder', 'full-stack'],
   openGraph: {
     type: 'website',
     locale: 'en_IN',
     url: 'https://agenticverse.in',
     siteName: 'AgenticVerse',
-    title: 'AgenticVerse — AI Agents, Automation & Software Products',
+    title: 'AgenticVerse — Building India\'s AI Empire',
     description:
-      'AgenticVerse builds custom AI agents, automation workflows, web applications, and SaaS products for businesses.',
+      'Jaggu builds custom AI agents, automation workflows, SaaS products, and full-stack software platforms. 10+ years of craft from Odisha, India.',
   },
 };
 

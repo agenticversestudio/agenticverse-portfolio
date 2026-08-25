@@ -1,0 +1,106 @@
+.section {
+  padding: var(--space-32) 0;
+  background: linear-gradient(180deg, transparent, rgba(255,109,41,0.025) 50%, transparent);
+  border-top: 1px solid var(--c-border-subtle);
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: 45fr 55fr;
+  gap: var(--space-20);
+  align-items: start;
+}
+
+/* Left */
+.left { display: flex; flex-direction: column; gap: var(--space-6); }
+.title {
+  font-size: var(--text-h2);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+.quote {
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-weight: 500;
+  font-style: italic;
+  color: var(--c-bone-dim);
+  line-height: 1.6;
+  border-left: 3px solid var(--c-orange);
+  padding-left: var(--space-5);
+}
+.signedBy {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  color: var(--c-ash);
+  letter-spacing: 0.04em;
+}
+
+.experiencePill {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  background: var(--c-raised);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5) var(--space-6);
+  width: fit-content;
+}
+.expNumber {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: var(--c-orange);
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+.expLabel {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-body);
+  color: var(--c-bone);
+}
+.expSub {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  color: var(--c-ash);
+  margin-top: 3px;
+}
+
+/* Right: Pillars */
+.pillars {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+.pillar {
+  display: flex;
+  gap: var(--space-5);
+  align-items: flex-start;
+  background: var(--c-raised);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  transition: border-color var(--transition-base), transform var(--transition-base) var(--ease-out-expo);
+}
+.pillar:hover { border-color: var(--c-orange-border); transform: translateX(4px); }
+
+.pillarEmoji { font-size: 1.75rem; flex-shrink: 0; line-height: 1; padding-top: 2px; }
+.pillarTitle {
+  font-size: var(--text-body-lg);
+  font-weight: 700;
+  color: var(--c-bone);
+  margin-bottom: var(--space-2);
+  letter-spacing: -0.01em;
+}
+.pillarDesc { font-size: var(--text-body-sm); color: var(--c-ash); line-height: 1.7; }
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .inner { grid-template-columns: 1fr; gap: var(--space-12); }
+}
+@media (max-width: 640px) {
+  .pillar { flex-direction: column; gap: var(--space-3); }
+}
