@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 };
 
 const METRICS = [
-  { value: '₹15K',     label: 'Budget',             note: 'Delivered enterprise-grade system' },
+  { value: '0%',       label: 'Commission Cut',     note: '100% direct guest bookings' },
   { value: '3 Months', label: 'Built in',            note: 'From zero to production' },
   { value: '1,072+',   label: 'JustDial Reviews',    note: 'Already an established business' },
   { value: '100%',     label: 'Owner-operated',      note: 'No dev needed day-to-day' },
@@ -111,9 +111,7 @@ export default function HotelRoyalPalaceCaseStudy() {
                 Just: bookings come in, money hits the account, guests arrive.
               </p>
               <p>
-                Budget was tight — <strong className={styles.highlight}>₹15,000</strong>.
-                But the quality expected was production-grade. That&apos;s the kind of problem
-                that requires an engineer who understands both the business and the code.
+                The system needed to be <strong className={styles.highlight}>100% production-grade</strong> — fast, secure, and reliable for real customer bookings. That&apos;s the kind of problem that requires an engineer who understands both the business and the code.
               </p>
             </div>
             <div className={styles.challengeStats}>

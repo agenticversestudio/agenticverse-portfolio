@@ -73,7 +73,7 @@ export default function FeaturedWork() {
             <p className={styles.projectStory}>
               Built end-to-end from scratch — complete backend, booking engine, payments,
               guest communication, and admin panel. 
-              <strong className={styles.highlight}> Budget: ₹15,000. Delivered: production-grade system.</strong>
+              <strong className={styles.highlight}> Delivered: Production-grade custom platform.</strong>
             </p>
 
             {/* Outcome checklist */}
