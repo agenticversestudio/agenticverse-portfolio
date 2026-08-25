@@ -67,9 +67,12 @@ export default function Navbar() {
 
           {/* Logo */}
           <Link href="/" className={styles.logo} aria-label="AgenticVerse home">
-            <span className={styles.logoMark}>
-              <Zap size={16} strokeWidth={2.5} />
-            </span>
+            <img
+              src="/images/logo/logo-mark.png"
+              alt="AgenticVerse Logo"
+              className={styles.logoImage}
+              style={{ width: '32px', height: '32px', objectFit: 'contain' }}
+            />
             <div className={styles.logoText}>
               <span className={styles.logoName}>Jaggu</span>
               <span className={styles.logoDivider}>/</span>

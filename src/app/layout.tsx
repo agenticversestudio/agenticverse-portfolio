@@ -12,6 +12,11 @@ export const metadata: Metadata = {
   description:
     'Jaggu (Jagatmohan Padhan) — Founder of AgenticVerse. 10+ years building custom AI agents, automation systems, SaaS products, and software platforms. Based in Odisha, India.',
   keywords: ['AI agents', 'automation', 'n8n', 'Next.js', 'SaaS', 'India', 'AgenticVerse', 'Jaggu', 'Jagatmohan', 'vibe coder', 'full-stack'],
+  icons: {
+    icon: '/images/logo/logo-mark.png',
+    shortcut: '/images/logo/logo-mark.png',
+    apple: '/images/logo/logo-mark.png',
+  },
   openGraph: {
     type: 'website',
     locale: 'en_IN',
@@ -20,6 +25,7 @@ export const metadata: Metadata = {
     title: 'AgenticVerse — Building India\'s AI Empire',
     description:
       'Jaggu builds custom AI agents, automation workflows, SaaS products, and full-stack software platforms. 10+ years of craft from Odisha, India.',
+    images: [{ url: 'https://agenticverse.in/images/logo/logo-full.png' }],
   },
 };
 

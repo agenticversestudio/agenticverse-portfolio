@@ -57,7 +57,11 @@ export default function Footer() {
             {/* Brand column */}
             <div className={styles.brandCol}>
               <Link href="/" className={styles.logo}>
-                <span className={styles.logoMark}><Zap size={16} strokeWidth={2.5} /></span>
+                <img
+                  src="/images/logo/logo-mark.png"
+                  alt="AgenticVerse Logo"
+                  style={{ width: '28px', height: '28px', objectFit: 'contain' }}
+                />
                 <span className={styles.logoName}>AgenticVerse</span>
               </Link>
               <p className={styles.tagline}>
