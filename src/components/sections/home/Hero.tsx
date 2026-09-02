@@ -8,17 +8,16 @@ import styles from './Hero.module.css';
 
 /* Terminal lines that animate one by one */
 const TERMINAL_LINES = [
-  { text: '> cd /empire && ls -la projects/',        delay: 0,    color: 'mono' },
+  { text: '> cd /empire && ls -la systems/',         delay: 0,    color: 'mono' },
   { text: 'hotel-royal-palace/    [LIVE ✓]',          delay: 0.4,  color: 'emerald' },
-  { text: 'ims-erp/               [SHIPPED ✓]',       delay: 0.8,  color: 'emerald' },
-  { text: 'agentic-call/          [ACTIVE ✓]',        delay: 1.2,  color: 'orange' },
-  { text: 'ai-product-architect/  [ACTIVE ✓]',        delay: 1.6,  color: 'orange' },
-  { text: 'learnrt/               [BUILDING...]',     delay: 2.0,  color: 'violet' },
-  { text: 'instaagent/            [BUILDING...]',     delay: 2.4,  color: 'violet' },
-  { text: 'lifeos/                [SPEC DONE]',       delay: 2.8,  color: 'ash' },
-  { text: '',                                          delay: 3.2,  color: 'mono' },
-  { text: '> echo "Building India\'s AI Empire 🔥"',  delay: 3.4,  color: 'mono' },
-  { text: 'Building India\'s AI Empire 🔥',           delay: 3.9,  color: 'orange' },
+  { text: 'ims-erp-system/        [SHIPPED ✓]',       delay: 0.8,  color: 'emerald' },
+  { text: 'ai-voice-agent/        [ACTIVE ✓]',        delay: 1.2,  color: 'orange' },
+  { text: 'fullstack-saas/        [ACTIVE ✓]',        delay: 1.6,  color: 'orange' },
+  { text: 'n8n-automation/        [ACTIVE ✓]',        delay: 2.0,  color: 'violet' },
+  { text: 'graficverse-agency/    [ACTIVE ✓]',        delay: 2.4,  color: 'emerald' },
+  { text: '',                                          delay: 2.8,  color: 'mono' },
+  { text: '> echo "Building India\'s AI Empire 🔥"',  delay: 3.0,  color: 'mono' },
+  { text: 'Building India\'s AI Empire 🔥',           delay: 3.5,  color: 'orange' },
 ];
 
 const STATS = [

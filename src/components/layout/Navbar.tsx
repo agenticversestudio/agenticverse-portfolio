@@ -8,6 +8,7 @@ import styles from './Navbar.module.css';
 
 const NAV_LINKS = [
   { href: '/work',     label: 'Work' },
+  { href: '/projects', label: 'Projects' },
   { href: '/services', label: 'Services' },
   { href: '/products', label: 'Products' },
   { href: '/about',    label: 'About' },

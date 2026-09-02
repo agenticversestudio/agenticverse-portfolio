@@ -1,0 +1,122 @@
+.page {
+  padding: calc(var(--navbar-h) + var(--space-16)) 0 var(--space-32);
+  min-height: 100svh;
+}
+
+.pageHeader {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin-bottom: var(--space-12);
+  max-width: 760px;
+}
+
+.pageTitle {
+  font-size: var(--text-h1);
+  font-weight: 900;
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+}
+
+.pageSub {
+  font-size: var(--text-body-lg);
+  color: var(--c-ash);
+  line-height: 1.75;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  background: var(--c-raised);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-8);
+  transition:
+    transform var(--transition-base) var(--ease-out-expo),
+    border-color var(--transition-base),
+    box-shadow var(--transition-base);
+}
+.card:hover {
+  transform: translateY(-4px);
+  border-color: var(--c-orange-border);
+  box-shadow: var(--shadow-orange);
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--c-emerald-soft);
+  color: var(--c-emerald);
+  border: 1px solid var(--c-emerald-border);
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.cardYear {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  color: var(--c-ash);
+  letter-spacing: 0.06em;
+}
+
+.cardName {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-display);
+  font-size: var(--text-h3);
+  font-weight: 800;
+  color: var(--c-bone);
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.cardArrow {
+  color: var(--c-orange);
+  flex-shrink: 0;
+}
+
+.cardDesc {
+  font-size: var(--text-body-sm);
+  color: var(--c-ash);
+  line-height: 1.75;
+}
+
+.techList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: var(--space-2);
+}
+
+.techPill {
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  color: var(--c-ash);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-pill);
+  padding: 3px 9px;
+  background: var(--c-border-subtle);
+  letter-spacing: 0.04em;
+}
+
+@media (max-width: 1100px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 700px)  { .grid { grid-template-columns: 1fr; } }
